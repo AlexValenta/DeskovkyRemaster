@@ -1,0 +1,3 @@
+4D Šachy;ano;2
+Poker;ne;3
+Bang;ano;3
